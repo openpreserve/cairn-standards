@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ---------- build stage: replicate upstream artifacts + render the static site ----------.
-FROM python:3.12-slim-trixie AS builder
+FROM python:3.15-slim-trixie AS builder
 WORKDIR /work
 
 # Hash-locked: a rebuild installs exactly the dependencies that were reviewed and tested, or
