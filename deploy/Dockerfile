@@ -29,7 +29,7 @@ RUN --mount=type=secret,id=github_token,required=false \
            cairn validate && cairn all'
 
 # ---------- runtime stage: a small nginx that seeds volumes and self-reloads ----------
-FROM nginx:1.30-alpine AS runtime
+FROM nginx:1.31-alpine AS runtime
 # The volume mount points and the snapshot belong to the syncer's unprivileged user (uid 10001,
 # created in deploy/Dockerfile.syncer), so whichever container mounts a fresh volume first, and
 # whether or not it is seeded from here, the syncer can write to it. nginx only needs to read.
