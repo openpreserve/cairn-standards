@@ -94,7 +94,7 @@ services:
   cloudflared:
     # Pinned like every other image: `latest` meant a restart could change the ingress with no
     # commit to show for it. Dependabot proposes new releases.
-    image: cloudflare/cloudflared:2026.11.2
+    image: cloudflare/cloudflared:2026.12.0
     profiles: ["tunnel"]
     command: tunnel --no-autoupdate run
     environment:
